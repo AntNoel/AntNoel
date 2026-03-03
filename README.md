@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I’m Anthony
 
-<!--
-**AntNoel/AntNoel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software engineer based in the U.S., focused on backend engineering and building production web applications.
 
-Here are some ideas to get you started:
+My current obsession is **[Creole Pale](https://www.creolepale.com/)** — a Haitian Creole learning project/business.  It’s a live Django web app featuring production REST APIs, integrated with AWS (S3) for scalable audio delivery, built to make Haitian Creole learning easier.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Tech I use
+- Backend: Python, Django
+- Frontend: JavaScript, React
+
+## Hobbies
+- Brazilian Jiu-Jitsu (blue belt)
+- Language learning (Spanish, Brazilian Portuguese, Haitian Creole)
+
+## How to reach me
+- LinkedIn: https://www.linkedin.com/in/anthonyjnoel/
+- Email: antjnoel@gmail.com
